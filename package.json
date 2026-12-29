@@ -1,0 +1,38 @@
+{
+  "name": "tiktok-creative-center-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for TikTok Creative Center: top 100 trending hashtags by country, top CTR ads with landing pages, trending videos, and video details.",
+  "type": "module",
+  "bin": {
+    "tiktok-creative-center-mcp": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tiktok",
+    "tiktok-api",
+    "creative-center",
+    "trending-hashtags",
+    "top-ads",
+    "ad-spy",
+    "rapidapi"
+  ],
+  "license": "MIT",
+  "homepage": "https://www.d-store.org/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dstore69/tiktok-creative-center-mcp.git"
+  }
+}
